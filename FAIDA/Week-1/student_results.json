@@ -1,0 +1,244 @@
+{
+  "generated_at": "2026-12-20T14:36:35",
+  "contact_source": "REST API (https://raw.githubusercontent.com/Supercalifragilisticexpialidociouscoder/II-II-Lab-Assignments/main/FAIDA/Week-1/api_sample.json) - HTTP 200",
+  "summary": {
+    "class_average": 73.76,
+    "pass_count": 9,
+    "grade_distribution": {
+      "A": 3,
+      "A+": 2,
+      "B": 2,
+      "F": 1,
+      "O": 2
+    },
+    "top_3": [
+      "Ishita Das",
+      "Diya Reddy",
+      "Vikram Singh"
+    ],
+    "subject_toppers": {
+      "FAI": {
+        "name": "Ishita Das",
+        "marks": 95
+      },
+      "OS": {
+        "name": "Ishita Das",
+        "marks": 97
+      },
+      "CN": {
+        "name": "Diya Reddy",
+        "marks": 95
+      },
+      "DBMS": {
+        "name": "Ishita Das",
+        "marks": 96
+      },
+      "MATHS": {
+        "name": "Ishita Das",
+        "marks": 98
+      }
+    }
+  },
+  "students": [
+    {
+      "roll_no": "25MVCSER0401",
+      "name": "Aarav Sharma",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 78,
+        "OS": 85,
+        "CN": 72,
+        "DBMS": 88,
+        "MATHS": 91
+      },
+      "total": 414,
+      "percentage": 82.8,
+      "grade": "A+",
+      "contact": {
+        "email": "aarav.s@example.org",
+        "phone": "98480 11201",
+        "city": "Hyderabad"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0402",
+      "name": "Diya Reddy",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 92,
+        "OS": 88,
+        "CN": 95,
+        "DBMS": 90,
+        "MATHS": 94
+      },
+      "total": 459,
+      "percentage": 91.8,
+      "grade": "O",
+      "contact": {
+        "email": "diya.r@example.org",
+        "phone": "98480 11202",
+        "city": "Secunderabad"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0403",
+      "name": "Rohan Verma",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 55,
+        "OS": 61,
+        "CN": 48,
+        "DBMS": 59,
+        "MATHS": 66
+      },
+      "total": 289,
+      "percentage": 57.8,
+      "grade": "B",
+      "contact": {
+        "email": "rohan.v@example.org",
+        "phone": "98480 11203",
+        "city": "Warangal"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0404",
+      "name": "Sneha Iyer",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 81,
+        "OS": 79,
+        "CN": 84,
+        "DBMS": 77,
+        "MATHS": 73
+      },
+      "total": 394,
+      "percentage": 78.8,
+      "grade": "A",
+      "contact": {
+        "email": "sneha.i@example.org",
+        "phone": "98480 11204",
+        "city": "Chennai"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0405",
+      "name": "Karthik Rao",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 38,
+        "OS": 45,
+        "CN": 52,
+        "DBMS": 41,
+        "MATHS": 35
+      },
+      "total": 211,
+      "percentage": 42.2,
+      "grade": "F",
+      "contact": {
+        "email": "karthik.r@example.org",
+        "phone": "98480 11205",
+        "city": "Vijayawada"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0406",
+      "name": "Ananya Gupta",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 67,
+        "OS": 72,
+        "CN": 69,
+        "DBMS": 74,
+        "MATHS": 80
+      },
+      "total": 362,
+      "percentage": 72.4,
+      "grade": "A",
+      "contact": {
+        "email": "ananya.g@example.org",
+        "phone": "98480 11206",
+        "city": "Hyderabad"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0407",
+      "name": "Vikram Singh",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 88,
+        "OS": 91,
+        "CN": 86,
+        "DBMS": 93,
+        "MATHS": 89
+      },
+      "total": 447,
+      "percentage": 89.4,
+      "grade": "A+",
+      "contact": {
+        "email": "vikram.s@example.org",
+        "phone": "98480 11207",
+        "city": "Karimnagar"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0408",
+      "name": "Meera Nair",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 73,
+        "OS": 64,
+        "CN": 70,
+        "DBMS": 68,
+        "MATHS": 77
+      },
+      "total": 352,
+      "percentage": 70.4,
+      "grade": "A",
+      "contact": {
+        "email": "meera.n@example.org",
+        "phone": "98480 11208",
+        "city": "Kochi"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0409",
+      "name": "Arjun Patel",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 59,
+        "OS": 55,
+        "CN": 62,
+        "DBMS": 48,
+        "MATHS": 57
+      },
+      "total": 281,
+      "percentage": 56.2,
+      "grade": "B",
+      "contact": {
+        "email": "arjun.p@example.org",
+        "phone": "98480 11209",
+        "city": "Ahmedabad"
+      }
+    },
+    {
+      "roll_no": "25MVCSER0410",
+      "name": "Ishita Das",
+      "branch": "CSE",
+      "marks": {
+        "FAI": 95,
+        "OS": 97,
+        "CN": 93,
+        "DBMS": 96,
+        "MATHS": 98
+      },
+      "total": 479,
+      "percentage": 95.8,
+      "grade": "O",
+      "contact": {
+        "email": "ishita.d@example.org",
+        "phone": "98480 11210",
+        "city": "Kolkata"
+      }
+    }
+  ]
+}
