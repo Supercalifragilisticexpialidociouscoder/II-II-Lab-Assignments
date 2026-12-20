@@ -1,0 +1,12 @@
+[
+  {"id": 1, "email": "aarav.s@example.org", "phone": "98480 11201", "address": {"city": "Hyderabad"}},
+  {"id": 2, "email": "diya.r@example.org", "phone": "98480 11202", "address": {"city": "Secunderabad"}},
+  {"id": 3, "email": "rohan.v@example.org", "phone": "98480 11203", "address": {"city": "Warangal"}},
+  {"id": 4, "email": "sneha.i@example.org", "phone": "98480 11204", "address": {"city": "Chennai"}},
+  {"id": 5, "email": "karthik.r@example.org", "phone": "98480 11205", "address": {"city": "Vijayawada"}},
+  {"id": 6, "email": "ananya.g@example.org", "phone": "98480 11206", "address": {"city": "Hyderabad"}},
+  {"id": 7, "email": "vikram.s@example.org", "phone": "98480 11207", "address": {"city": "Karimnagar"}},
+  {"id": 8, "email": "meera.n@example.org", "phone": "98480 11208", "address": {"city": "Kochi"}},
+  {"id": 9, "email": "arjun.p@example.org", "phone": "98480 11209", "address": {"city": "Ahmedabad"}},
+  {"id": 10, "email": "ishita.d@example.org", "phone": "98480 11210", "address": {"city": "Kolkata"}}
+]
